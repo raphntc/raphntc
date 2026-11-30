@@ -42,13 +42,20 @@ Tenho experiência com programas de Bug Bounty e projetos de Pentest, com foco n
 
 ## 🚀 Projetos em destaque
 
-| Projeto | Descrição |
-|---|---|
-| ⚡ [Portal Evil — M5StickC Plus](https://github.com/raphntc/Portal-Evil-M5STICK-C-PLUS) | Captive portal educacional para conscientização de Wi-Fi, publicado no M5Burner (+1.000 downloads). |
-| 📡 [Portal Evil — ESP32-WROOM](https://github.com/raphntc/portal-evil-esp32-wroom) | Laboratório de segurança Wi-Fi com foco em defesa (captive portal + deauth / 802.11w). |
-| 💰 [Moedario](https://moedario.com.br) | App de finanças pessoais em produção. |
-| 🤝 [Localy](https://localyapp.com.br) | Marketplace de serviços locais, em lançamento. |
+### 🛡️ Segurança ofensiva & Hardware
 
+| Projeto | O que é | Stack |
+|---|---|---|
+| ⚡ [Portal Evil — M5StickC Plus](https://github.com/raphntc/Portal-Evil-M5STICK-C-PLUS) | Captive portal educacional de conscientização Wi-Fi: dashboard com login, settings na web e export CSV/JSON. **Publicado no M5Burner · +1.000 downloads · 26★** | `C++` · `ESP32` · `Arduino` |
+| 📡 [Portal Evil — M5StickS3](https://github.com/raphntc/Portal-Evil-M5STICK-S3) | Dois projetos num só firmware: Evil Portal (captive portal) + WiFi Duck (BadUSB). | `C++` · `ESP32-S3` · `Arduino` |
+| 📶 [Portal Evil — ESP32-WROOM](https://github.com/raphntc/portal-evil-esp32-wroom) | Laboratório Wi-Fi com foco em **defesa**: captive portal, deauth (DoS 802.11) e mitigação 802.11w. | `C++` · `Arduino` |
+
+### 🌐 Produtos web
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| 💰 [Moedario](https://moedario.com.br) | App de finanças pessoais — orçamento, dívidas, metas e investimentos — com PWA no celular. | `Python` · `Flask` · `SQLite` |
+| 🤝 [Localy](https://localyapp.com.br) | Marketplace hiperlocal que conecta clientes a profissionais de serviços via WhatsApp. | `Node.js` · `Web` |
 ## 📊 Estatísticas
 
 <p align="center">
