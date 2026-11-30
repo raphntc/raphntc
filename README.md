@@ -15,13 +15,39 @@ Sou profissional de TI, formado em Análise e Desenvolvimento de Sistemas e atua
 
 Tenho experiência com programas de Bug Bounty e projetos de Pentest, com foco na identificação de vulnerabilidades e na avaliação da segurança de aplicações e sistemas. Possuo conhecimentos em **Web Pentest e Wireless Pentest**, além de interesse em **Hardware Hacking**, área na qual também desenvolvo projetos pessoais.
 
-Busco aprimorar continuamente minhas habilidades em cibersegurança, explorar novas técnicas e contribuir para a construção de sistemas mais seguros e resilientes.
-
 - 🛡️ Foco atual: Red Team, Web Pentest e Wireless Pentest
 - 🐞 Caçando vulnerabilidades em programas de Bug Bounty
 - 🔧 Projetos pessoais de Hardware Hacking
 - 🤝 Aberto a trocar ideias sobre segurança ofensiva, CTFs e colaborações
 - 📫 Vamos nos conectar? Me encontre no **[LinkedIn](https://www.linkedin.com/in/raphaelmarques01/)**
+
+## 🎓 Certificações
+
+- **Certified Web Red Team Analyst (Web-RTA)** — CyberWarfare Labs · 2026 · exame 100% prático · [verificar](https://labs.cyberwarfare.live/credential/achievement/69d9666ce0ce686baefd6753)
+- **DCPT — Desec Security** · *em preparação*
+
+## 🧰 Ferramentas & Tecnologias
+
+<p>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux">
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite">
+  <img src="https://img.shields.io/badge/Nmap-004C6D?style=for-the-badge" alt="Nmap">
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" alt="Metasploit">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+</p>
+
+## 🚀 Projetos em destaque
+
+| Projeto | Descrição |
+|---|---|
+| ⚡ [Portal Evil — M5StickC Plus](https://github.com/raphntc/Portal-Evil-M5STICK-C-PLUS) | Captive portal educacional para conscientização de Wi-Fi, publicado no M5Burner (+1.000 downloads). |
+| 📡 [Evil Portal — ESP32-WROOM](https://github.com/raphntc/evil-portal-esp32-wroom) | Laboratório de segurança Wi-Fi com foco em defesa (captive portal + deauth / 802.11w). |
+| 💰 [Moedario](https://moedario.com.br) | App de finanças pessoais em produção, em VPS própria com Nginx. |
+| 🤝 [Localy](https://localyapp.com.br) | Marketplace de serviços locais, em lançamento. |
 
 ## 📊 Estatísticas
 
