@@ -45,7 +45,7 @@ Tenho experiência com programas de Bug Bounty e projetos de Pentest, com foco n
 | Projeto | Descrição |
 |---|---|
 | ⚡ [Portal Evil — M5StickC Plus](https://github.com/raphntc/Portal-Evil-M5STICK-C-PLUS) | Captive portal educacional para conscientização de Wi-Fi, publicado no M5Burner (+1.000 downloads). |
-| 📡 [Evil Portal — ESP32-WROOM](https://github.com/raphntc/evil-portal-esp32-wroom) | Laboratório de segurança Wi-Fi com foco em defesa (captive portal + deauth / 802.11w). |
+| 📡 [Portal Evil — ESP32-WROOM](https://github.com/raphntc/portal-evil-esp32-wroom) | Laboratório de segurança Wi-Fi com foco em defesa (captive portal + deauth / 802.11w). |
 | 💰 [Moedario](https://moedario.com.br) | App de finanças pessoais em produção. |
 | 🤝 [Localy](https://localyapp.com.br) | Marketplace de serviços locais, em lançamento. |
 
