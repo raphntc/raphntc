@@ -19,6 +19,7 @@ Tenho experiência com programas de Bug Bounty e projetos de Pentest, com foco n
 - 🐞 Caçando vulnerabilidades em programas de Bug Bounty
 - 🔧 Projetos pessoais de Hardware Hacking
 - 🤝 Aberto a trocar ideias sobre segurança ofensiva, CTFs e colaborações
+- 💼 Aberto a oportunidades júnior em Pentest / AppSec (remoto)
 - 📫 Vamos nos conectar? Me encontre no **[LinkedIn](https://www.linkedin.com/in/raphaelmarques01/)**
 
 ## 🎓 Certificações
@@ -47,7 +48,7 @@ Tenho experiência com programas de Bug Bounty e projetos de Pentest, com foco n
 | Projeto | O que é | Stack |
 |---|---|---|
 | ⚡ [Portal Evil — M5StickC Plus](https://github.com/raphntc/Portal-Evil-M5STICK-C-PLUS) | Captive portal educacional de conscientização Wi-Fi: dashboard com login, settings na web e export CSV/JSON. **Publicado no M5Burner · +1.000 downloads · 26★** | `C++` · `ESP32` · `Arduino` |
-| 📡 [Portal Evil — M5StickS3](https://github.com/raphntc/Portal-Evil-M5STICK-S3) | Dois projetos num só firmware: Evil Portal (captive portal) + WiFi Duck (BadUSB). | `C++` · `ESP32-S3` · `Arduino` |
+| 📡 [VEXZORD — M5StickS3](https://github.com/raphntc/VEXZORD-M5STICK-S3) | Dois projetos num só firmware: Evil Portal (captive portal) + WiFi Duck (BadUSB). Em desenvolvimento ativo. | `C++` · `ESP32-S3` · `Arduino` |
 | 📶 [Portal Evil — ESP32-WROOM](https://github.com/raphntc/portal-evil-esp32-wroom) | Laboratório Wi-Fi com foco em **defesa**: captive portal, deauth (DoS 802.11) e mitigação 802.11w. | `C++` · `Arduino` |
 
 ### 🌐 Produtos web
@@ -60,7 +61,8 @@ Tenho experiência com programas de Bug Bounty e projetos de Pentest, com foco n
 
 <p align="center">
   <img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub" />
-  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais usadas" /></p>
+  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais usadas" />
+</p>
 
 <p align="center">
   <picture>
