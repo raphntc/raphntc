@@ -57,10 +57,10 @@ Formado em ADS e estudante de Engenharia de Software.
 |---|---|---|
 | OWASP Top 10, autenticação, lógica de negócio e APIs REST | Revisão de segurança, boas práticas OWASP e automação de testes | ESP32/M5Stack, firmware, laboratórios Wi-Fi e BadUSB |
 
-Contribuo em projetos open source de segurança — scanners, documentação OWASP e ferramentas da comunidade. A atividade abaixo se atualiza sozinha:
+Contribuo em projetos open source de segurança — scanners, documentação OWASP e ferramentas da comunidade. Minha constância de contribuições abaixo se atualiza sozinha:
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raphntc&bg_color=0a0e14&color=00ff9c&line=00d4ff&point=7c5cff&area=true&hide_border=true" alt="Gráfico de atividade no GitHub" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=raphntc&theme=dark&hide_border=true" alt="Sequência de contribuições no GitHub" />
 </p>
 
 ## 🧰 Arsenal
