@@ -51,15 +51,17 @@ Formado em ADS e estudante de Engenharia de Software.
 | 💰 [Moedario](https://moedario.com.br) | Finanças pessoais — orçamento, dívidas, metas e investimentos — com PWA no celular | `Python` · `Flask` · `SQLite` |
 | 🤝 [Localy](https://localyapp.com.br) | Marketplace hiperlocal que conecta clientes a profissionais de serviços via WhatsApp | `Node.js` · `Web` |
 
-## 🌱 Open source de segurança
+## 🎯 Áreas de atuação
 
-Contribuindo em projetos reais da comunidade — scanner, documentação OWASP e ferramentas:
+| 🌐 Pentest Web & APIs | 🛡️ AppSec | 📡 Wireless & Hardware |
+|---|---|---|
+| OWASP Top 10, autenticação, lógica de negócio e APIs REST | Revisão de segurança, boas práticas OWASP e automação de testes | ESP32/M5Stack, firmware, laboratórios Wi-Fi e BadUSB |
 
-- ✅ **Loophalt** — port da regra `SEC007` (credential in URL) para Ruby, [PR #866 mergeado](https://github.com/loophalt/loophalt/pull/866)
-- ✅ **Loophalt** — port da regra `XSS005` para Python, [PR #868 mergeado](https://github.com/loophalt/loophalt/pull/868)
-- 🔄 **OWASP ASVS** — revisão de terminologia pt-BR (SSRF / request smuggling), [PR #3476](https://github.com/OWASP/ASVS/pull/3476)
-- 🔄 **ESP32 Labs** — tradução pt-BR, [PR #28](https://github.com/agharsallah/esp-labs-web/pull/28)
-- 🔄 **WebSentinelKit** — guia de contribuição, [PR #1](https://github.com/JucieltonSantos/websentinel-kit/pull/1)
+Contribuo em projetos open source de segurança — scanners, documentação OWASP e ferramentas da comunidade. A atividade abaixo se atualiza sozinha:
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raphntc&bg_color=0a0e14&color=00ff9c&line=00d4ff&point=7c5cff&area=true&hide_border=true" alt="Gráfico de atividade no GitHub" width="100%" />
+</p>
 
 ## 🧰 Arsenal
 
