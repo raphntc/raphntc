@@ -52,12 +52,21 @@ Formado em ADS e estudante de Engenharia de Software.
 
 ### Segurança ofensiva & hardware
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| 📡 [VEXZORD — M5StickS3](https://github.com/z3r4kdev/VEXZORD-M5STICK-S3) | Firmware ofensivo/de laboratório para StickS3 com dashboard web, recon, BLE/IR Lab e mascote macabro. Roadmap multi-dispositivo em [docs/MULTI-DEVICE.md](https://github.com/z3r4kdev/VEXZORD-M5STICK-S3/blob/main/docs/MULTI-DEVICE.md) | `C++` · `ESP32-S3` · `Arduino` |
-| ⚡ [Portal Evil HUEBR — M5StickC Plus](https://github.com/z3r4kdev/Portal-Evil-M5STICK-C-PLUS) | Captive portal educacional de conscientização Wi-Fi, com dashboard, settings na web e export CSV/JSON. Publicado no M5Burner, **+1.000 downloads** | `C++` · `ESP32` · `Arduino` |
-| 🕯️ [CRYPTBOUND — M5StickS3](https://github.com/z3r4kdev/CRYPTBOUND-M5STICK-S3) | Jogo 2D modo história top-down de mundo aberto para StickS3, com trilha sonora, controle pelo celular via Wi-Fi e save | `C++` · `ESP32-S3` · `Arduino` |
-| 📶 [Portal Evil — ESP32-WROOM](https://github.com/z3r4kdev/portal-evil-esp32-wroom) | Laboratório Wi-Fi com foco em defesa: captive portal, deauth 802.11 e mitigação 802.11w | `C++` · `Arduino` |
+<p align="center"><a href="https://github.com/z3r4kdev/VEXZORD-M5STICK-S3"><img src="./assets/proj-vexzord.svg" width="100%" alt="VEXZORD — M5StickS3" /></a></p>
+
+Firmware ofensivo/de laboratório para StickS3 com dashboard web, recon, BLE/IR Lab e mascote macabro. Roadmap multi-dispositivo (um repo, vários aparelhos M5Stack) em [docs/MULTI-DEVICE.md](https://github.com/z3r4kdev/VEXZORD-M5STICK-S3/blob/main/docs/MULTI-DEVICE.md). `C++` · `ESP32-S3` · `Arduino`
+
+<p align="center"><a href="https://github.com/z3r4kdev/Portal-Evil-M5STICK-C-PLUS"><img src="./assets/proj-portal.svg" width="100%" alt="Portal Evil HUEBR — M5StickC Plus" /></a></p>
+
+Captive portal educacional de conscientização Wi-Fi, com dashboard, settings na web e export CSV/JSON. Publicado no M5Burner com **+1.000 downloads**. `C++` · `ESP32` · `Arduino`
+
+<p align="center"><a href="https://github.com/z3r4kdev/CRYPTBOUND-M5STICK-S3"><img src="./assets/proj-cryptbound.svg" width="100%" alt="CRYPTBOUND — M5StickS3" /></a></p>
+
+Jogo 2D modo história top-down de mundo aberto para StickS3, com trilha sonora, controle pelo celular via Wi-Fi e save. `C++` · `ESP32-S3` · `Arduino`
+
+<p align="center"><a href="https://github.com/z3r4kdev/portal-evil-esp32-wroom"><img src="./assets/proj-wroom.svg" width="100%" alt="Portal Evil — ESP32-WROOM" /></a></p>
+
+Laboratório Wi-Fi com foco em defesa: captive portal, deauth 802.11 e mitigação 802.11w. `C++` · `Arduino`
 
 ### Produtos web
 
