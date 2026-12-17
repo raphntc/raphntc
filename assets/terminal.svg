@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Terminal: nmap, burp, esp32">
+  <rect width="1200" height="190" rx="10" fill="#050505" stroke="#660000" stroke-width="2"/>
+  <rect width="1200" height="34" rx="10" fill="#1a0505"/>
+  <circle cx="26" cy="17" r="7" fill="#ff1a1a"/><circle cx="52" cy="17" r="7" fill="#8b0000"/><circle cx="78" cy="17" r="7" fill="#444444"/>
+  <text x="110" y="23" font-family="monospace" font-size="15" fill="#8a8a8a">z3r4k@kali: ~/red-team</text>
+  <g font-family="monospace" font-size="19">
+    <text x="30" y="72" fill="#ff3333">root@z3r4k:~# <tspan fill="#e6e6e6">nmap -sV --script vuln alvo.lab</tspan></text>
+    <text x="30" y="104" fill="#8a8a8a">[*] recon · enumeração · lógica de negócio · IDOR</text>
+    <text x="30" y="136" fill="#ff3333">root@z3r4k:~# <tspan fill="#e6e6e6">./vexzord --device m5sticks3 --dashboard</tspan></text>
+    <text x="30" y="168" fill="#8a8a8a">[*] evil portal · ble · ir lab · recon suite</text>
+  </g>
+</svg>

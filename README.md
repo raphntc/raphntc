@@ -28,6 +28,9 @@ Formado em ADS e estudante de Engenharia de Software.
 - 🔎 **Pesquisa:** auditoria de aplicações open source self-hosted e divulgação responsável de vulnerabilidades
 - 💬 **Bora trocar ideia** sobre segurança ofensiva, CTFs, automação de recon e projetos da comunidade
 
+
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%" /></p>
+
 ## `[ certificações ]`
 
 | Certificação | Status |
@@ -37,7 +40,12 @@ Formado em ADS e estudante de Engenharia de Software.
 | **Certified Red Team Analyst (CRTA)** — CyberWarFare Labs | 🔥 Em andamento |
 | **AI Red Team Analyst (AI-RTA)** — CyberWarFare Labs | 🔥 Em andamento |
 
+
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%" /></p>
+
 ## `[ projetos ]`
+
+<p align="center"><img src="./assets/terminal.svg" alt="Terminal red team" width="100%" /></p>
 
 ### Segurança ofensiva & hardware
 
@@ -55,6 +63,9 @@ Formado em ADS e estudante de Engenharia de Software.
 | 💰 [Moedario](https://moedario.com.br) | Finanças pessoais — orçamento, dívidas, metas e investimentos — com PWA no celular | `Python` · `Flask` · `SQLite` |
 | 🤝 [Localy](https://localyapp.com.br) | Marketplace hiperlocal que conecta clientes a profissionais de serviços via WhatsApp | `Node.js` · `Web` |
 
+
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%" /></p>
+
 ## `[ pesquisa ]`
 
 Audito aplicações web open source (principalmente self-hosted) procurando falhas de lógica e controle de acesso, com validação em laboratório local e divulgação responsável aos mantenedores. Também estudo segurança de IA — prompt injection, agentes, MCP e RAG — na trilha AI-RTA.
@@ -71,6 +82,9 @@ Firmware publicado também no [M5Burner](https://burner.m5stack.com/) (perfil **
   <img src="https://streak-stats.demolab.com?user=z3r4kdev&theme=dark&background=0A0000&ring=FF1A1A&fire=FF1A1A&currStreakLabel=FF3333&hide_border=true" alt="Sequência de contribuições no GitHub" />
 </p>
 
+
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%" /></p>
+
 ## `[ arsenal ]`
 
 <p>
@@ -86,6 +100,9 @@ Firmware publicado também no [M5Burner](https://burner.m5stack.com/) (perfil **
   <img src="https://img.shields.io/badge/ESP32-FF1A1A?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
 </p>
 
+
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%" /></p>
+
 ## `[ estatísticas ]`
 
 <p align="center">
@@ -100,7 +117,7 @@ Firmware publicado também no [M5Burner](https://burner.m5stack.com/) (perfil **
   </picture>
 </p>
 
----
+<p align="center"><img src="./assets/footer.svg" alt="z3r4kdev" width="100%" /></p>
 
 <p align="center">
   Curtiu algum projeto? Deixa uma ⭐, abre uma issue ou me chama no
