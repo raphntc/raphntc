@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/raphaelmarques01/"><img src="https://img.shields.io/badge/LinkedIn-raphaelmarques01-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Web--RTA-Certificado-00ff9c?style=for-the-badge&logoColor=black" alt="Certificação Web-RTA" />
-  <img src="https://img.shields.io/badge/AppSec-Web%20%26%20APIs-00d4ff?style=for-the-badge" alt="AppSec Web e APIs" />
-  <img src="https://img.shields.io/badge/Hardware-ESP32%20%2F%20M5Stack-7c5cff?style=for-the-badge" alt="Hardware Hacking ESP32 e M5Stack" />
+  <a href="https://www.linkedin.com/in/raphaelmarques01/"><img src="https://img.shields.io/badge/LinkedIn-raphaelmarques01-8B0000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Web--RTA-Certificado-FF1A1A?style=for-the-badge&logoColor=white" alt="Certificação Web-RTA" />
+  <img src="https://img.shields.io/badge/AppSec-Web%20%26%20APIs-B30000?style=for-the-badge" alt="AppSec Web e APIs" />
+  <img src="https://img.shields.io/badge/Hardware-ESP32%20%2F%20M5Stack-660000?style=for-the-badge" alt="Hardware Hacking ESP32 e M5Stack" />
 </p>
 
 <p align="center"><em>"O conhecimento é o caminho para a liberdade."</em></p>
@@ -28,7 +28,7 @@ Formado em ADS e estudante de Engenharia de Software.
 - 🔎 **Pesquisa:** auditoria de aplicações open source self-hosted e divulgação responsável de vulnerabilidades
 - 💬 **Bora trocar ideia** sobre segurança ofensiva, CTFs, automação de recon e projetos da comunidade
 
-## 🏅 Certificações
+## `[ certificações ]`
 
 | Certificação | Status |
 |---|---|
@@ -37,7 +37,7 @@ Formado em ADS e estudante de Engenharia de Software.
 | **Certified Red Team Analyst (CRTA)** — CyberWarFare Labs | 🔥 Em andamento |
 | **AI Red Team Analyst (AI-RTA)** — CyberWarFare Labs | 🔥 Em andamento |
 
-## 🚀 Projetos em destaque
+## `[ projetos ]`
 
 ### Segurança ofensiva & hardware
 
@@ -55,11 +55,11 @@ Formado em ADS e estudante de Engenharia de Software.
 | 💰 [Moedario](https://moedario.com.br) | Finanças pessoais — orçamento, dívidas, metas e investimentos — com PWA no celular | `Python` · `Flask` · `SQLite` |
 | 🤝 [Localy](https://localyapp.com.br) | Marketplace hiperlocal que conecta clientes a profissionais de serviços via WhatsApp | `Node.js` · `Web` |
 
-## 🔎 Pesquisa em segurança
+## `[ pesquisa ]`
 
 Audito aplicações web open source (principalmente self-hosted) procurando falhas de lógica e controle de acesso, com validação em laboratório local e divulgação responsável aos mantenedores. Também estudo segurança de IA — prompt injection, agentes, MCP e RAG — na trilha AI-RTA.
 
-## 🎯 Áreas de atuação
+## `[ áreas_de_atuação ]`
 
 | 🌐 Pentest Web & APIs | 🛡️ AppSec | 📡 Wireless & Hardware |
 |---|---|---|
@@ -68,25 +68,25 @@ Audito aplicações web open source (principalmente self-hosted) procurando falh
 Firmware publicado também no [M5Burner](https://burner.m5stack.com/) (perfil **z3r4k**), com mais de 1.1k downloads somados. Minha constância de contribuições abaixo se atualiza sozinha:
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=z3r4kdev&theme=dark&hide_border=true" alt="Sequência de contribuições no GitHub" />
+  <img src="https://streak-stats.demolab.com?user=z3r4kdev&theme=dark&background=0A0000&ring=FF1A1A&fire=FF1A1A&currStreakLabel=FF3333&hide_border=true" alt="Sequência de contribuições no GitHub" />
 </p>
 
-## 🧰 Arsenal
+## `[ arsenal ]`
 
 <p>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Nmap-004C6D?style=for-the-badge" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/Kali_Linux-8B0000?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF1A1A?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Nmap-660000?style=for-the-badge" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Metasploit-B30000?style=for-the-badge" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/Wireshark-8B0000?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Python-660000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Bash-B30000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Flask-1A0000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Linux-8B0000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/ESP32-FF1A1A?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
 </p>
 
-## 📊 Estatísticas
+## `[ estatísticas ]`
 
 <p align="center">
   <img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub" />
