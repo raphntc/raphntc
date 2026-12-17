@@ -31,7 +31,7 @@ Formado em ADS, estudante de Engenharia de Software, de Monte Alto-SP.
 | Projeto | Descrição |
 |---|---|
 | [VEXZORD](https://github.com/z3r4kdev/VEXZORD-M5STICK-S3) | Firmware ofensivo/de laboratório para M5StickS3: dashboard web, recon, BLE/IR Lab e mascote macabro. Roadmap [multi-dispositivo](https://github.com/z3r4kdev/VEXZORD-M5STICK-S3/blob/main/docs/MULTI-DEVICE.md) |
-| [Portal Evil HUEBR](https://github.com/z3r4kdev/Portal-Evil-M5STICK-C-PLUS) | Captive portal educacional de conscientização Wi-Fi para M5StickC Plus. Publicado no M5Burner, **+1.000 downloads** |
+| [WIFI-EVIL-M5STICK-C-PLUS](https://github.com/z3r4kdev/WIFI-EVIL-M5STICK-C-PLUS) | Captive portal educacional de conscientização Wi-Fi para M5StickC Plus. Publicado no M5Burner, **+1.000 downloads** |
 | [CRYPTBOUND](https://github.com/z3r4kdev/CRYPTBOUND-M5STICK-S3) | Jogo 2D modo história top-down de mundo aberto para M5StickS3, com trilha sonora e controle pelo celular |
 | [WIFI-EVIL-ESP32-WROOM](https://github.com/z3r4kdev/WIFI-EVIL-ESP32-WROOM) | Laboratório Wi-Fi com foco em defesa: captive portal, deauth 802.11 e mitigação 802.11w |
 
