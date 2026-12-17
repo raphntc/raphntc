@@ -5,21 +5,43 @@
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#ff1a1a"/><stop offset="0.6" stop-color="#b30000"/><stop offset="1" stop-color="#ff4d4d"/>
+      <animate attributeName="x1" values="0;1;0" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;2;1" dur="6s" repeatCount="indefinite"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ff1a1a" stroke-opacity="0.07"/></pattern>
     <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000000" fill-opacity="0.35"/></pattern>
+    <clipPath id="type"><rect x="60" y="45" width="0" height="35"><animate attributeName="width" values="0;430;430" keyTimes="0;0.25;1" dur="5s" repeatCount="indefinite"/></rect></clipPath>
   </defs>
   <rect width="1200" height="340" fill="url(#bg)"/><rect width="1200" height="340" fill="url(#grid)"/>
   <rect x="0" y="0" width="1200" height="6" fill="url(#accent)"/><rect x="0" y="334" width="1200" height="6" fill="url(#accent)"/>
-  <text x="60" y="70" font-family="monospace" font-size="20" fill="#ff4d4d">root@z3r4k:~# ./whoami --red-team</text>
-  <text x="57" y="150" font-family="monospace" font-size="70" font-weight="bold" fill="#ff1a1a" opacity="0.4">RAPHAEL MARQUES</text>
-  <text x="62" y="150" font-family="monospace" font-size="70" font-weight="bold" fill="#ffffff">RAPHAEL MARQUES</text>
-  <text x="60" y="205" font-family="monospace" font-size="30" fill="#ff3333">PENTESTER JÚNIOR · APPSEC · RED TEAM</text>
+  <g clip-path="url(#type)"><text x="60" y="70" font-family="monospace" font-size="20" fill="#ff4d4d">root@z3r4k:~# ./whoami --red-team</text></g>
+  <rect x="492" y="52" width="11" height="20" fill="#ff1a1a"><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect>
+  <g font-family="monospace" font-size="70" font-weight="bold">
+    <text x="57" y="150" fill="#ff1a1a" opacity="0.4">RAPHAEL MARQUES
+      <animateTransform attributeName="transform" type="translate" values="0 0;-3 1;2 -1;0 0;0 0" keyTimes="0;0.08;0.16;0.24;1" dur="2.8s" repeatCount="indefinite"/>
+    </text>
+    <text x="62" y="150" fill="#ffffff">RAPHAEL MARQUES
+      <animate attributeName="opacity" values="1;1;0.75;1;1;0.9;1" keyTimes="0;0.7;0.72;0.74;0.9;0.92;1" dur="4s" repeatCount="indefinite"/>
+    </text>
+  </g>
+  <rect x="0" y="118" width="1200" height="3" fill="#ff1a1a" opacity="0">
+    <animate attributeName="y" values="100;185;100" dur="3.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.5;0" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="60" y="205" font-family="monospace" font-size="30" fill="#ff3333">PENTESTER JÚNIOR · APPSEC · RED TEAM
+    <animate attributeName="opacity" values="1;0.55;1" dur="2.4s" repeatCount="indefinite"/>
+  </text>
   <text x="60" y="250" font-family="monospace" font-size="22" fill="#c9c9c9">web/api offensive security · bug bounty · hardware hacking ESP32/M5Stack</text>
   <text x="60" y="300" font-family="monospace" font-size="20" fill="#8a8a8a">[ Web-RTA ] [ CRTA ] [ AI-RTA ] [ DCPT ]</text>
   <g font-family="monospace" font-size="20" fill="#ff1a1a" opacity="0.6">
-    <text x="990" y="90">   .-.</text><text x="990" y="115">  (o o)</text><text x="990" y="140">  | O |</text><text x="990" y="165">   '-'</text>
+    <text x="990" y="90">   .-.</text>
+    <text x="990" y="115">  (<tspan><animate attributeName="fill" values="#ff1a1a;#ffffff;#ff1a1a" dur="1.6s" repeatCount="indefinite"/>o</tspan> <tspan><animate attributeName="fill" values="#ffffff;#ff1a1a;#ffffff" dur="1.6s" repeatCount="indefinite"/>o</tspan>)</text>
+    <text x="990" y="140">  | O |</text><text x="990" y="165">   '-'</text>
     <text x="990" y="205" fill="#8a8a8a"> z3r4kdev</text>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3s" repeatCount="indefinite"/>
   </g>
+  <rect x="0" y="-60" width="1200" height="60" fill="#ff1a1a" opacity="0.05">
+    <animate attributeName="y" values="-60;340" dur="5s" repeatCount="indefinite"/>
+  </rect>
   <rect width="1200" height="340" fill="url(#scan)"/>
 </svg>
